@@ -1,0 +1,1 @@
+I used AI to help me understand what some of the sections were like. I did not know how to create the code of conduct, so I used AI to help me create it by giving me a step-by-step guide on how to create a code of conduct in GitHub. I'm really bad at explaining stuff, so I used AI to create the README.md, and I did proofread it.
